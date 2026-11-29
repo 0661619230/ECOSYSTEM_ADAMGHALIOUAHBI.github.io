@@ -30,6 +30,16 @@ it is not a child account or a place to publish a child's credentials. Real
 OAuth secrets and database credentials belong only in the API host's
 environment, never in the frontend or Git history.
 
+## GitHub contribution activity
+
+<div align="center">
+  <a href="https://github.com/ADAMGHALIOUAHBI">
+    <img src="public/assets/github-contribution-stats.svg" width="760" alt="Daily GitHub contribution activity for ADAMGHALIOUAHBI" />
+  </a>
+</div>
+
+The chart is generated from GitHub's contribution calendar and refreshed daily.
+
 ## Local development
 
 

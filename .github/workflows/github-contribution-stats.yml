@@ -1,7 +1,15 @@
 name: Update GitHub contribution stats
 
 on:
+  schedule:
+    - cron: "23 6 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/github-contribution-stats.yml
+      - scripts/update-github-contribution-stats.mjs
+      - README.md
 
 permissions:
   contents: write
