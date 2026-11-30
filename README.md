@@ -12,8 +12,10 @@ school, location, contact details, or personal social accounts.
 index.html                         Vite entry point
 about.html                         About and privacy page
 timeline.html                      Learning journey page
+blog.html                           Playful learning stories and activities
 src/
   App.tsx                          Shared navigation, home, and about views
+  blog/                            Story collection and article content
   components/                      3D background, music, language cards, and login UI
   protectedUSERS_root_path_secure/ Parent-approved GitHub sign-in UI
   music/                           Empty public playlist and local-only library
@@ -108,12 +110,12 @@ Push notifications need a backend and are not enabled yet.
 <!-- language-metrics:start -->
 | Language | Equal starter share | Measured source share | Files | File types | Starter |
 |----------|---------------------|-----------------------|-------|------------|---------|
-| 🦀 Rust | 12.5% | 1.1% | 1 | `.rs` | [Open](./starters/rust/README.md) |
-| 🐹 Go | 12.5% | 1.0% | 2 | `.go` | [Open](./starters/go/README.md) |
-| 🐍 Python | 12.5% | 2.2% | 4 | `.py` | [Open](./starters/python/README.md) |
-| 🔷 TypeScript | 12.5% | 63.2% | 28 | `.ts, .tsx` | [Open](./starters/typescript/README.md) |
-| ⚡ JavaScript | 12.5% | 1.0% | 4 | `.js, .mjs, .cjs` | [Open](./starters/javascript/README.md) |
-| 🗃️ SQL | 12.5% | 0.8% | 5 | `.sql` | [Open](./starters/sql/README.md) |
-| 🎨 CSS | 12.5% | 29.9% | 5 | `.css` | [Open](./starters/css/README.md) |
-| 🌐 HTML | 12.5% | 0.8% | 2 | `.html, .htm` | [Open](./starters/html/README.md) |
+| 🦀 Rust | 12.5% | 1.0% | 1 | `.rs` | [Open](./starters/rust/README.md) |
+| 🐹 Go | 12.5% | 0.9% | 2 | `.go` | [Open](./starters/go/README.md) |
+| 🐍 Python | 12.5% | 2.1% | 4 | `.py` | [Open](./starters/python/README.md) |
+| 🔷 TypeScript | 12.5% | 61.8% | 31 | `.ts, .tsx` | [Open](./starters/typescript/README.md) |
+| ⚡ JavaScript | 12.5% | 0.9% | 4 | `.js, .mjs, .cjs` | [Open](./starters/javascript/README.md) |
+| 🗃️ SQL | 12.5% | 0.7% | 5 | `.sql` | [Open](./starters/sql/README.md) |
+| 🎨 CSS | 12.5% | 31.9% | 6 | `.css` | [Open](./starters/css/README.md) |
+| 🌐 HTML | 12.5% | 0.7% | 2 | `.html, .htm` | [Open](./starters/html/README.md) |
 <!-- language-metrics:end -->
