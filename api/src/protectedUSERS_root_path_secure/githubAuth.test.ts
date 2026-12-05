@@ -19,7 +19,10 @@ test('session tokens are stored as deterministic SHA-256 hashes, not raw values'
 });
 
 test('family sign-in requires a configured allowlisted GitHub login', () => {
-  assert.equal(isAllowedGitHubLogin('ADAMGHALIOUAHBI', 'adamghalioUAHBI'), true);
-  assert.equal(isAllowedGitHubLogin('someone-else', 'adamghalioUAHBI'), false);
-  assert.equal(isAllowedGitHubLogin('adamghalioUAHBI', ''), false);
+  const allowedLogins = 'ADAMGHALIOUAHBI,NoaOuahbi,simoouahbi';
+  assert.equal(isAllowedGitHubLogin('ADAMGHALIOUAHBI', allowedLogins), true);
+  assert.equal(isAllowedGitHubLogin('noaouahbi', allowedLogins), true);
+  assert.equal(isAllowedGitHubLogin('SIMOOUAHBI', allowedLogins), true);
+  assert.equal(isAllowedGitHubLogin('someone-else', allowedLogins), false);
+  assert.equal(isAllowedGitHubLogin('ADAMGHALIOUAHBI', ''), false);
 });
