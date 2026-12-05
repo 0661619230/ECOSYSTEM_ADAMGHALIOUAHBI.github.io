@@ -129,7 +129,7 @@ export default function ProtectedUsersPage() {
           <span className="protected-users-icon"><ShieldCheck size={23} /></span>
           <p className="eyebrow">PARENT-APPROVED AREA</p>
           <h1 id="protected-users-title">Family access</h1>
-          <p>Simoouahbi, NoaOuahbi, and ADAMGHALIOUAHBI can sign in on the family sites.</p>
+          <p>Registered repository owners can sign in with GitHub to manage their account and social follow requests.</p>
         </div>
 
         {(authNotice === 'not_authorized' || authNotice === 'access_denied') && pageState !== 'signed-in' && (
